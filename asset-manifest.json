@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/theme-context-app/static/css/main.12883ac9.css",
+    "main.js": "/theme-context-app/static/js/main.cce6882c.js",
+    "index.html": "/theme-context-app/index.html",
+    "main.12883ac9.css.map": "/theme-context-app/static/css/main.12883ac9.css.map",
+    "main.cce6882c.js.map": "/theme-context-app/static/js/main.cce6882c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12883ac9.css",
+    "static/js/main.cce6882c.js"
+  ]
+}
